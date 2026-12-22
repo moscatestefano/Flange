@@ -8,7 +8,8 @@ namespace Preliy.Flange.Orchestration
     {
         None = 0,
         Syringe = 1,
-        Screwdriver = 2
+        Screwdriver = 2,
+        MountedSyringe = 3
     }
 
     /// <summary>
